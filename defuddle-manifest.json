@@ -1,11 +1,99 @@
 {
-  "schemaVersion": 1,
-  "versionCode": 1,
-  "version": "0.19.13-1",
+  "schemaVersion": 2,
+  "versionCode": 8,
+  "version": "0.19.13-8",
   "upstreamDefuddleVersion": "0.19.13",
-  "minBridgeVersion": 1,
-  "sha256": "a49bbebd0806d5cdc6e0edc4ba9d2c1cfe8cc52f7d46eccd22a11c684ca83f62",
-  "sizeBytes": 425150,
-  "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/defuddle.js?v=1",
-  "publishedAt": "2026-11-26T04:07:03.847Z"
+  "minBridgeVersion": 2,
+  "core": {
+    "file": "defuddle.js",
+    "sha256": "ce3f7e52fd7f6b3ff5902490079781943ae6fc779731f5864af38a6d573916a9",
+    "sizeBytes": 350203,
+    "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/defuddle.js?v=ce3f7e52fd7f"
+  },
+  "extractor": {
+    "file": "rs-extractor.js",
+    "sha256": "9497f3ee5c3c016ab51d254a06461eeafc76546e65406de3074f4c3d7cfc2164",
+    "sizeBytes": 52611,
+    "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-extractor.js?v=9497f3ee5c3c"
+  },
+  "adapters": [
+    {
+      "id": "notion",
+      "file": "rs-adapters/notion.js",
+      "sha256": "0407a279fb93159a8c36b59189184fd9e27c6440d5af924d12789f4cea32f316",
+      "sizeBytes": 19273,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-adapters/notion.js?v=0407a279fb93",
+      "domains": [
+        "notion.site",
+        "notion.so"
+      ],
+      "domMarkers": [
+        "#notion-app"
+      ],
+      "alwaysLoad": false
+    },
+    {
+      "id": "reddit",
+      "file": "rs-adapters/reddit.js",
+      "sha256": "ab65b1d0922cc617ab792924ca14ac2eb95e54c4da8e4be8aa5a1066cc397332",
+      "sizeBytes": 11279,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-adapters/reddit.js?v=ab65b1d0922c",
+      "domains": [
+        "reddit.com",
+        "redd.it"
+      ],
+      "domMarkers": [
+        "shreddit-post"
+      ],
+      "alwaysLoad": false
+    },
+    {
+      "id": "forum",
+      "file": "rs-adapters/forum.js",
+      "sha256": "53048bcf7433e4670ce312bfd5f043e7da0c889dd5ffea7e14e3437ab633ca62",
+      "sizeBytes": 7378,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-adapters/forum.js?v=53048bcf7433",
+      "domains": [
+        "lihkg.com",
+        "hkgolden.com",
+        "discuss.com.hk",
+        "uwants.com"
+      ],
+      "domMarkers": [],
+      "alwaysLoad": false
+    },
+    {
+      "id": "forem",
+      "file": "rs-adapters/forem.js",
+      "sha256": "318ccb729b49e3c70a538c4c82eded716c94262c9efcc850f7e9821392bc66bd",
+      "sizeBytes": 6676,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-adapters/forem.js?v=318ccb729b49",
+      "domains": [
+        "dev.to"
+      ],
+      "domMarkers": [
+        ".crayons-article__body"
+      ],
+      "alwaysLoad": false
+    }
+  ],
+  "publishedAt": "2026-12-07T15:14:51.329Z",
+  "updates": [
+    {
+      "versionCode": 7,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [],
+      "summary": "Minor parser maintenance",
+      "publishedAtMs": 1795682802254
+    },
+    {
+      "versionCode": 8,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated extraction rules",
+      "publishedAtMs": 1796656491329
+    }
+  ]
 }
